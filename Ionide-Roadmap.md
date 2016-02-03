@@ -51,6 +51,13 @@ _[FSI panel enhancements discussion](https://github.com/ionide/ionide-fsharp/iss
 
 * Syntax Highlighting
 
+# Tool Integration
+
+* [Fix for project management](https://github.com/fsprojects/Fix)
+* [BenchmarkDotNet](https://github.com/PerfDotNet/BenchmarkDotNet)
+* Test Runners?
+
+
 # Documentation
 
 ¯\\\_(ツ)\_/¯
