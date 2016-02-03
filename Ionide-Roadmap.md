@@ -1,5 +1,17 @@
 # Current Feature Enhancements
 
+## Autocomplete 
+* Add F# keywords [#141](https://github.com/ionide/ionide-fsharp/issues/141)
+* Use text buffer for completions 
+* Multiple Completion Providers [#195](https://github.com/ionide/ionide-fsharp/issues/195)
+* Path completion in strings and comments
+
+
+## Ionide-FAKE
+
+* Improve Error Messages [#203](https://github.com/ionide/ionide-fsharp/issues/203)
+*
+
 
 # New Features
 
@@ -9,6 +21,8 @@ _New features that already exist in VFPT will likely depend on the completion of
 
 * [Code Folding/Outlining VFPT style](http://fsprojects.github.io/VisualFSharpPowerTools/outlining.html)
 * [Syntax Coloring](http://fsprojects.github.io/VisualFSharpPowerTools/syntaxcoloring.html)
+* AST Based Document Map/Outline [#76](https://github.com/ionide/ionide-fsharp/issues/76)
+* Function Argument Helper (tupled and curried) [#69](https://github.com/ionide/ionide-fsharp/issues/69)
 
 ### Using [Block Decorations](http://blog.atom.io/2016/02/03/introducing-block-decorations.html) 
 
@@ -33,4 +47,10 @@ _New features that already exist in VFPT will likely depend on the completion of
 
 ## FSI Panel
 
+_[FSI panel enhancements discussion](https://github.com/ionide/ionide-fsharp/issues/104)_
+
 * Syntax Highlighting
+
+# Documentation
+
+¯\\\_(ツ)\_/¯
