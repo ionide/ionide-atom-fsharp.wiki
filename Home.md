@@ -1,1 +1,1 @@
-Welcome to the FSharp.Atom wiki!
+Welcome to the Ionide-FSharp (Atom) wiki!
