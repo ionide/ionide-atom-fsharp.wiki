@@ -11,7 +11,17 @@
 ## Ionide-FAKE
 
 * Improve Error Messages [#203](https://github.com/ionide/ionide-fsharp/issues/203)
-*
+
+
+## FSI Panel
+
+_[FSI panel enhancements discussion](https://github.com/ionide/ionide-fsharp/issues/104)_
+
+* Code Input with autocomplete
+
+# Code Snippers
+
+* Computation Expression Scaffold
 
 
 # New Features
@@ -46,11 +56,13 @@ _New features that already exist in VFPT will likely depend on the completion of
 
 * [Generate References for F# Interactive](http://fsprojects.github.io/VisualFSharpPowerTools/generatereferences.html)
 
-## FSI Panel
 
-_[FSI panel enhancements discussion](https://github.com/ionide/ionide-fsharp/issues/104)_
+* Proper Syntax Highlighting
 
-* Syntax Highlighting
+## Code Info Panel
+* Show full type signature with all methods and overloads with their documentation
+* Include remarks and other documentation sections left out of tooltips
+
 
 # Tool Integration
 
