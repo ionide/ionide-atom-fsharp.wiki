@@ -21,7 +21,10 @@ _[FSI panel enhancements discussion](https://github.com/ionide/ionide-fsharp/iss
 
 # Code Snippets
 
-* Computation Expression Scaffold
+* Computation Expression Builder
+* Type Definition, abstract types, structs, interfaces
+* Members, member vals, abstract members
+
 
 
 # New Features
