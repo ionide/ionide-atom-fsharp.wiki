@@ -19,7 +19,7 @@ _[FSI panel enhancements discussion](https://github.com/ionide/ionide-fsharp/iss
 
 * Code Input with autocomplete
 
-# Code Snippers
+# Code Snippets
 
 * Computation Expression Scaffold
 
