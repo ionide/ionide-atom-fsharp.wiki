@@ -5,6 +5,7 @@
 * Use text buffer for completions 
 * Multiple Completion Providers [#195](https://github.com/ionide/ionide-fsharp/issues/195)
 * Path completion in strings and comments
+* Use xml doc files for tooltips
 
 
 ## Ionide-FAKE
