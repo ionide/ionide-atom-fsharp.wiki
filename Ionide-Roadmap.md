@@ -1,5 +1,8 @@
 # Current Feature Enhancements
 
+## General
+* Local overloads for all settings in `.ionide` file
+
 ## Autocomplete 
 * Add F# keywords [#141](https://github.com/ionide/ionide-fsharp/issues/141)
 * Use text buffer for completions 
