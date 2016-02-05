@@ -24,6 +24,8 @@ _[FSI panel enhancements discussion](https://github.com/ionide/ionide-fsharp/iss
 * Computation Expression Builder
 * Type Definition, abstract types, structs, interfaces
 * Members, member vals, abstract members
+* records
+* match cases
 
 
 
