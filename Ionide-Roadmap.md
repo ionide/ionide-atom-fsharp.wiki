@@ -46,6 +46,7 @@ _New features that already exist in VFPT will likely depend on the completion of
 * [Syntax Coloring](http://fsprojects.github.io/VisualFSharpPowerTools/syntaxcoloring.html)
 * AST Based Document Map/Outline [#76](https://github.com/ionide/ionide-fsharp/issues/76)
 * Function Argument Helper (tupled and curried) [#69](https://github.com/ionide/ionide-fsharp/issues/69)
+* Brace matching for appropriate F# constructs
 
 ### Using [Block Decorations](http://blog.atom.io/2016/02/03/introducing-block-decorations.html) 
 
