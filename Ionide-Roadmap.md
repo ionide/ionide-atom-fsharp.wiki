@@ -18,6 +18,8 @@
 _[FSI panel enhancements discussion](https://github.com/ionide/ionide-fsharp/issues/104)_
 
 * Code Input with autocomplete
+* Support commandline args for fsi (default launch)
+* Launch FSI with configs (sets of commandline args)
 
 # Code Snippets
 
