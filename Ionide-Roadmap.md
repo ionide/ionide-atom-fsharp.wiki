@@ -21,6 +21,8 @@ _[FSI panel enhancements discussion](https://github.com/ionide/ionide-fsharp/iss
 
 # Code Snippets
 
+Compiler Safe Snippet style that can be translated to the appropriate format for atom, vscode and vs?
+
 * Computation Expression Builder
 * Type Definition, abstract types, structs, interfaces
 * Members, member vals, abstract members
