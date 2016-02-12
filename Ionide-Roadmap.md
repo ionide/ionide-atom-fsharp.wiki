@@ -33,6 +33,7 @@ Compiler Safe Snippet style that can be translated to the appropriate format for
 * Members, member vals, abstract members
 * records
 * match cases
+* `.ionide` settings snippets (default config etc)
 
 
 
